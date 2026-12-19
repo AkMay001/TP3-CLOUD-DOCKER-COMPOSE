@@ -1,6 +1,6 @@
 # TP 3 — Application multi-services avec Docker Compose
 
-ETUDIANTE: AKELY MAYLINE PHOEBE EDWINQ
+ETUDIANTE: AKELY MAYLINE PHOEBE EDWINA
 Cours : Introduction au Cloud Computing — L3 SI (RIST & BDGL)
 
 Application de trois services orchestrés par Docker Compose :
