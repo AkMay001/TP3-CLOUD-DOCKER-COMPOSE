@@ -1,7 +1,7 @@
 # TP 3 — Séance 4 : Une application multi-services avec Docker Compose
 
 **Introduction au Cloud Computing — L3 SI (RIST & BDGL)**
-**Binôme :**AKELY MAYLINE PHOEBE EDWINA
+**ETUDIANTE :** AKELY MAYLINE PHOEBE EDWINA
 **Architecture :** API Flask + PostgreSQL 17 + stockage objet MinIO (compatible S3)
 **PROFESSEUR:** Dr BAKAYOKO IBRAHIMA
 
